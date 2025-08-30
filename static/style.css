@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+form input {
+    width: 70%;
+    padding: 10px;
+}
+form button {
+    padding: 10px;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
